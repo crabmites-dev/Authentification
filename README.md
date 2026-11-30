@@ -104,24 +104,7 @@ cd frontend
 npm install
 ```
 
----
 
-# Configuration
-
-Créer un fichier `.env` dans le dossier **backend**.
-
-```env
-PORT=
-
-DB_HOST=
-DB_PORT=
-DB_USER=
-DB_PASSWORD=
-DB_NAME=
-
-JWT_SECRET=
-JWT_EXPIRES_IN=
-```
 
 ---
 
